@@ -20,7 +20,7 @@ Fix issue #15 by deleting an unnecessary line of code which caused the error.
 ## Subject Line Conventions
 
 * The first word of the subject line should be a verb.
-* Using keyword "Fixes" in conjunction with an issue number (e.g. #4) in the subject line will automatically close an issue.
+* Using keyword "Fixes" in conjunction with an issue number (e.g. #4) in the subject line will automatically close an issue. I think the keyword can also be used in the body to achieve the same thing.
 * The subject line should begin with a capital letter.
 * The subject line should be able to complete this sentence: _If applied this commit will **subject line here**._
 In context of the example above, it would read: _If applied this commit will **change appearance of user interface**._
